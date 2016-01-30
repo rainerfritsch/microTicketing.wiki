@@ -1,4 +1,4 @@
-Welcome to the MicroTicketing wiki!
+# Wiki zum MicroTicketing System
 
 [[Features]]
 
